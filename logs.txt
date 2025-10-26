@@ -1,0 +1,15 @@
+2025-10-23 14:00:15 192.168.1.10 AUTH_FAIL User not found for "admin"
+2025-10-23 14:01:00 192.168.1.1 AUTH_SUCCESS User "user1" logged in
+2025-10-23 14:03:30 172.16.0.1 FILE_ACCESS Read file "report.pdf"
+2025-10-23 14:05:01 172.16.0.2 AUTH_FAIL Password mismatch for "bob"
+2025-10-23 14:07:45 10.0.0.1 SYSTEM_INFO Database backup initiated
+2025-10-23 14:10:00 192.168.1.50 AUTH_SUCCESS Successful session creation
+2025-10-23 14:12:05 192.168.1.10 AUTH_FAIL Invalid security token
+2025-10-23 14:13:55 172.16.0.1 AUTH_SUCCESS User "alice" logged out
+2025-10-23 14:15:30 192.168.1.99 SYSTEM_ERROR Disk Full
+2025-10-23 14:18:10 192.168.1.10 AUTH_FAIL Failed database connection attempt
+2025-10-23 14:20:01 10.1.1.100 AUTH_FAIL Password attempt 1 failed for "target"
+2025-10-23 14:20:20 10.1.1.100 AUTH_FAIL Password attempt 2 failed for "target"
+2025-10-23 14:20:45 10.1.1.100 AUTH_DENIED Connection refused after multiple failures
+2025-10-23 14:22:00 192.168.1.50 AUTH_SUCCESS Successful access from Bob
+2025-10-23 14:25:30 172.16.0.2 AUTH_FAIL Account locked due to repeated attempts
